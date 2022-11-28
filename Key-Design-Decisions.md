@@ -5,6 +5,28 @@ Winner: collection
 ### Row-level Security
 create custom role in AccesssControl module from zeppelin
 
+### How do we link tokens and Sites objects?
+```
+
+    mapping(uint256 => uint256) public tokenIdToLevels;
+
+   struct Site { 
+      address owner;
+      address controller;
+      string contentId; //ipfs hash example)
+      string ENS;
+      string sourceCodeUrl; // maybe we break into another struct
+   }
+
+   uint[] SitesIndex;
+   mapping(uint => Site) SitesMap;
+
+   function geSitefromToken(uint256 tokenId) public view returns (site memory) {
+    Site site = SitesMap[tokenId];
+    return site;
+   }
+```
+
 ### Library
 
 Should we use library? If so when?
