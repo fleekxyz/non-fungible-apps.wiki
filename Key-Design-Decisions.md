@@ -6,6 +6,9 @@ Winner: collection
 create custom role in AccesssControl module from zeppelin
 
 ### How do we link tokens and Sites objects?
+
+Do we attach the properties of sites to the NFT itself and update the existing mapping or use a new mapping? Do we use structs?
+
 ```
 
     mapping(uint256 => uint256) public tokenIdToLevels;
