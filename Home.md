@@ -11,10 +11,11 @@ Why Contracts
 
 Roadmap
 
-1. describe: standard, static sites only, metadata
+1. describe: basic structure, static sites, metadata, nft
 2. access: content link
 3. control: access control, link to other contracts, meta-transactions
-4. expand: add infra types, contract integrations
+4. standards
+5. expand: add infra types, contract integrations
 
 Useful links:
 Previous discussion: https://github.com/FleekHQ/fleek/discussions/20
