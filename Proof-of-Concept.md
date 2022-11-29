@@ -1,14 +1,40 @@
+Purpose of the POC:
+- should it be integrated for next milestone?
+ J: no
+ V: no
+- What is final product?
+  - crud on sites
+  - trades on it (this is for later) 
+
+Other decisions:
+Separate UI
+- Tailwind
+- Minimal UI
+- Create should be included
+- We don't have to own it, or verify
+- ens integrated later maybe for verify
+
+No verification for POC
+
 Simple end to end flow:
 
-- use npm commands to mint
-- this would call a service, that has the owner/minter role
-    - has to have dnslink added with ipns or ipfs
-    - input wallet address for owner and controller (future: need signature to confirm ownership)
-    - some sort of rate limiting: we mint but one root domain can only mint 1 per week
-- mint contract and assign owner
-    - owner
-    - controller
-    - site content hash
-    - ens
-    - git repo + commit hash
-- view it in opensea
+- create contracts
+    - basic structure
+    - fields
+        - owner
+        - controller
+        - site content hash
+        - ens
+        - git repo + commit hash
+    - access control
+    - create
+        - input wallet address for owner and controller (future: need signature to confirm ownership)
+    - update attributes
+    - proper uri surfacing of content link
+- ui
+    - create
+    - update attributes
+    - view
+    - link to open the site
+    - display properly in opensea
+- admin commands
