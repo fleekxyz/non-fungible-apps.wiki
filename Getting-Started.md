@@ -20,9 +20,17 @@ The Faucet application is where you can retrieve your free `MATIC` for testing o
 
 # Testing
 
+## Hardhat
+
+> 🛠️ Work in progress...
+
+## Foundry
+
 > 🛠️ Work in progress...
 
 # Deploying
+
+After developing your changes you are up to deploy the contracts through testnets and test it. We recommend using `Mumbai-Testnet` but you may choose any network you want. You can checkout the deploying script under [scripts folder](https://github.com/FleekHQ/contracts/tree/main/scripts).
 
 > 🛠️ Work in progress...
 
@@ -34,7 +42,7 @@ Here we will be pointing out some useful links to get things going and more know
 
 -   [OpenZeppelin](https://docs.openzeppelin.com/contracts/4.x/)
 -   [How To Build an App NFT](https://medium.com/pinata/how-to-build-an-app-nft-7c57b51698e7)
--   [Solidity Tutorial : all about Bytes](https://jeancvllr.medium.com/solidity-tutorial-all-about-bytes-9d88fdb22676)
+-   [Solidity Tutorial: all about Bytes](https://jeancvllr.medium.com/solidity-tutorial-all-about-bytes-9d88fdb22676)
 -   [Deploy a Smart Contract Using Alchemy](https://wiki.polygon.technology/docs/develop/alchemy/)
 
 ## Interact with Ethereum
