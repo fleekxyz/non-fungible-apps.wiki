@@ -1,12 +1,22 @@
 This section is going to help user to get started with the development within this project.
 
-# Setup Metamask
+# Setup your wallet
+
+Essentially an entry point for web3 stack is defining a place to safely identify and secure your assets. A crypto wallet is where you are able to create a secure key for interact with all web3 world.
+
+There are a lot of different crypto wallet applications in the market, but we recommend getting started with [Metamask](https://metamask.io/). You are able to download and install the browser extension from its website. After installing, you need to follow the instructions to setup your wallet, make your 12 words password secure and you are good to go.
 
 # Polygon Network
 
+In the web3 world there are a bunch of different networks that you can interact with. Each network has its own particularities and features. This project takes [Polygon Network](https://polygon.technology/) as it start main network and we will be approaching it in the following content. You will need to setup the network in your wallet to make it possible to communicate with it. Follow [this instruction on Polygon wiki](https://wiki.polygon.technology/docs/develop/metamask/config-polygon-on-metamask/) to setup the network in your Metamask wallet. It is important to setup both `Polygon-Mainnet` and `Mumbai-Testnet`.
+
 ## Mumbai testnet
 
+Almost every network has mocked version for development purposes, that's what we call `testnet`. Polygon is not different and its testnet is called Mumbai. If you have followed the [the previous section](#polygon-network), you should already have the `Mumbai-Testnet` setup on your Metamask wallet and you are able to select it in the top right corner of your browser extension. Working with the testnet we can get free amounts of `MATIC`, so we are able to pay for Ethereum gas and test out our contracts.
+
 ## Faucet
+
+The Faucet application is where you can retrieve your free `MATIC` for testing on `Mumbai-Testnet`. First of all access the [Polygon Faucet app](https://faucet.polygon.technology/), and select `Mumbai` in the network selection field. The token selection field should be set to `MATIC Token`. Now grab your wallet address on your Metamask extension and paste it in the wallet address field. Submit the form and wait for few seconds and the you will be able to see a few `MATIC` on your wallet.
 
 # Testing
 
