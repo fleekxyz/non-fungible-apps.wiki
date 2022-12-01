@@ -1,4 +1,4 @@
-This section is going to help user to get started with the development within this project.
+Feeling lost? That's fine! Lets check how to get things going. This section will guide you at least with the basics about how to get started.
 
 # Setup your wallet
 
@@ -20,4 +20,29 @@ The Faucet application is where you can retrieve your free `MATIC` for testing o
 
 # Testing
 
+> 🛠️ Work in progress...
+
 # Deploying
+
+> 🛠️ Work in progress...
+
+# Useful Links
+
+Here we will be pointing out some useful links to get things going and more knowledge about the approached subject:
+
+## Build contracts
+
+-   [OpenZeppelin](https://docs.openzeppelin.com/contracts/4.x/)
+-   [How To Build an App NFT](https://medium.com/pinata/how-to-build-an-app-nft-7c57b51698e7)
+-   [Solidity Tutorial : all about Bytes](https://jeancvllr.medium.com/solidity-tutorial-all-about-bytes-9d88fdb22676)
+-   [Deploy a Smart Contract Using Alchemy](https://wiki.polygon.technology/docs/develop/alchemy/)
+
+## Interact with Ethereum
+
+-   [Ethers](https://docs.ethers.io/)
+-   [wagmi](https://wagmi.sh/)
+
+## Train your skills
+
+-   [Ethernaut](https://ethernaut.openzeppelin.com/)
+-   [CryptoZombies](https://cryptozombies.io/)
