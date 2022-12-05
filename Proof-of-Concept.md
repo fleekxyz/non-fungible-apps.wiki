@@ -7,6 +7,9 @@
 * Documentation and Wiki
 * Demo: review of contract code, build, compile and interact
 
+### Milestone 0.5
+* Open source
+
 ### Milestone 1
 
 * Contract improvements
