@@ -37,5 +37,6 @@ This is the landing point for Fleek's initiative to implement infrastructure as 
 * Meta-transactions (requires discussion)
 * New infra types (backend, contracts, )
 
-Background:
+### Background
+
 Fleek presented "sites as nfts" originally and the idea was take make web applications deployed on Fleek NFTs and mint them on chain. Since then we have been discussing the concept and what the next steps should be including ramping up on the POC work for it. Some of the discussion can be found at https://github.com/FleekHQ/fleek/discussions/20. This wiki is the starting point of capturing any further development in this repo and wiki with the aim to open source it as soon as possible and building this with the community.
