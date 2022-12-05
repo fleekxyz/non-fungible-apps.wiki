@@ -1,1 +1,0 @@
-* Do we need to prevent people from minting the same website code? Maybe for phishing protection we offer some warning
