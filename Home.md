@@ -31,7 +31,7 @@ This is the landing point for Fleek's initiative to implement infrastructure as 
 5. Standardization
 
 6. Extensions
-* Verifications
+* Verifications (code, phishing, integration verifications)
 * Lens integration
 * Ceramic integration
 * Meta-transactions (requires discussion)
