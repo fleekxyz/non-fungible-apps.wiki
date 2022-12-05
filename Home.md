@@ -15,6 +15,7 @@ This is the landing point for Fleek's initiative to implement infrastructure as 
 * Basic structure of contracts, static sites use case, minimal metadata, ERC721 integration, access control
 * Minimal UI (minting, listing, viewing, visiting)
 * Documentation (installing, running, testing, contributing) and Wiki (project structure, engineering topics)
+* Open source
 * Discuss utility of product and value creation/extraction
 
 2. Contract improvements and hardening
