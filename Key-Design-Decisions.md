@@ -13,7 +13,12 @@ TODO: consider security of metatransactions and if that gives more merit to sing
 
 ### Access Control
 
-Since ERC721 covers the access control in terms of owning a token. We will extend the OpenZeppelin `AccessControl` module to give our sites database row-level security with both owner and controller roles.
+At start the assumption was to use the OpenZeppelin’s AccessControl module. But after some tests we have found that AccessControl would not fit our needs. Changing roles for tokens after a transfer transaction would not  be possible because the contract can’t list the addresses bound to a role, so clear the token role addresses would not be possible. To solve this issue we tried also using the OpenZeppelin’s AccessControlEnumerable module, but to clear up a role would require iterating and removing each of the addresses bound to it, which would be gas intensive and expensive for some cases. Another goal we wanted to accomplish with the roles management was to retrieve all the addresses bound to a role, which we would be unable simply extending EnumerableAccessControl.
+
+We came up with the FleekAccessControl which fills the requirements mentioned above. With it, we are able to have role based control of each token and also for the entire collection individually. Our developed contract uses the combination of mapping and arrays to implement:
+- Address-role binding;
+- Enum based roles that can be extended;
+- A versioning system that doesn’t require iterations to clean up the roles. 
 
 ### How do we link tokens and Sites objects?
 
@@ -63,7 +68,7 @@ Thanks to input from this Discord conversation: https://discord.com/channels/888
 
 ### Metadata
 
-Traditionally art NFTs use a JSON file that has the content hash.  Another approach we saw on Alchemy docs, was to use the base64 data.
+Traditionally art NFTs use a JSON file that has the content hash. We saw in the Alchemy docs an approach that was suitable for what we needed.  Surfacing the metadata as a base64 string from the contract itself instead of pointing to an IPFS file
 
 ```
    function getTokenURI(uint256 tokenId) public returns (string memory){
@@ -82,5 +87,32 @@ Traditionally art NFTs use a JSON file that has the content hash.  Another appro
         )
     );
 ```
+This allowed us to surface the URI as a run time value based on the current value of the variables of our contracts, i.e., dynamic metadata. 
 
-using this, we will dynamically generate the URI so that the ERC721 compatible metadata could be displayed for various presentation layers like wallets and marketplaces.
+Based on this we set our own metadata structure:
+
+```
+function tokenURI(uint256 tokenId) public view virtual override returns (string memory) {
+        _requireMinted(tokenId);
+        address owner = ownerOf(tokenId);
+        App storage app = _apps[tokenId];
+
+        bytes memory dataURI = abi.encodePacked(
+            '{',
+                '"name":"', app.name, '",',
+                '"description":"', app.description, '",',
+                '"owner":"', Strings.toHexString(uint160(owner), 20), '",',
+                '"external_url":"', app.externalURL, '",',
+                '"image":"', app.image, '",',
+                '"attributes": [',
+                    '{"trait_type": "ENS", "value":"', app.ENS,'"},',
+                    '{"trait_type": "Commit Hash", "value":"', app.builds[app.currentBuild].commitHash,'"},',
+                    '{"trait_type": "Repository", "value":"', app.builds[app.currentBuild].gitRepository,'"},',
+                    '{"trait_type": "Version", "value":"', Strings.toString(app.currentBuild),'"}',
+                ']',
+            '}'
+        );
+
+        return string(abi.encodePacked(_baseURI(), Base64.encode((dataURI))));
+    }
+```
