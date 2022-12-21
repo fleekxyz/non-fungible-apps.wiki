@@ -1,4 +1,4 @@
-Feeling lost? That's fine! Lets check how to get things going. This section will guide you at least with the basics about how to get started.
+Feeling lost? That's fine! Lets check how to get things going. This section will guide you at least with the basics about how to get started. Note, depending on how experienced you are with Web3, you might not need some of the earlier sections so see where you fall into when using this guide.
 
 # Setup your wallet
 
