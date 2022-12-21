@@ -20,15 +20,15 @@ The Faucet application is where you can retrieve your free `MATIC` for testing o
 
 # Testing
 
-For testing instructions, please refer to the testing section of our readme https://github.com/fleekxyz/non-fungible-apps/blob/main#-testing-contracts.
+We use Hardat and Foundry for test. To get instructions about it, please refer to the testing section of our [readme](https://github.com/fleekxyz/non-fungible-apps/blob/main#-testing-contracts)
 
 # Deploying
 
 After developing your changes you are up to deploy the contracts through testnets and test it. We recommend using `Mumbai-Testnet` but you may choose any network you want.
 
-For deployment instructions, please refer to the deployments section of our readme https://github.com/fleekxyz/non-fungible-apps/blob/main#-deployment.
+For deployment instructions, please refer to the deployments section of our [readme](https://github.com/fleekxyz/non-fungible-apps/blob/main#-deployment).
 
-You can checkout the deploying script under [scripts folder](https://github.com/FleekHQ/contracts/tree/main/scripts).
+You can checkout the deploying script under [scripts folder](https://github.com/fleekxyz/non-fungible-apps/tree/main/scripts).
 
 # Useful Links
 
