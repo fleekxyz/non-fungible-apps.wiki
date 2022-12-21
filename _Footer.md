@@ -1,1 +1,1 @@
-From Fleek :zap:  with :heart: 
+<p style="text-align: center;">From Fleek :zap:  with :heart:</p>
