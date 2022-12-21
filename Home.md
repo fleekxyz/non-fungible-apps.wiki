@@ -21,16 +21,27 @@ With the availability of L2's like Polygon. It made sense for us to develop this
 * Open source
 * Discuss utility of product and value creation/extraction
 
+We are here :checkered_flag:
+
 2. Contract improvements and hardening
 * Further testing and review
+* Basic structures for community hosting
+* Update UI to support community hosting usecase
 * Add more metadata/functionality
 * Proxy
 * Gas optimizations, security review, fuzz testing
 * Finalize testnet instance
 
+2.5 Offchain Components
+* Fleek API to verify source to build
+* DNS verification API
+* Watchers to availability sample community hosters
+
 3. Audit and Deploy to mainnet
 
-4. Integration to Fleek XYZ
+At this point MVP is complete :checkered_flag: MVP! MVP! MVP! durantcrying.gif
+
+4. Further Integration to Fleek XYZ
 
 5. Standardization
 
@@ -39,8 +50,8 @@ With the availability of L2's like Polygon. It made sense for us to develop this
 * Lens integration
 * Ceramic integration
 * Meta-transactions (requires discussion)
-* New infra types (backend, contracts, )
+* New infra types (backend, contracts)
 
 ### Background
 
-Fleek presented "sites as nfts" originally and the idea was take make web applications deployed on Fleek NFTs and mint them on chain. Since then we have been discussing the concept and what the next steps should be including ramping up on the POC work for it. Some of the discussion can be found at https://github.com/FleekHQ/fleek/discussions/20. This wiki is the starting point of capturing any further development in this repo and wiki with the aim to open source it as soon as possible and building this with the community.
+Fleek presented "sites as nfts" originally and the idea was take make web applications deployed on Fleek NFTs and mint them on chain and find useful applications for the community. Since then we have been discussing the concept and what the next steps should be including ramping up on the POC work for it. Some of the discussion can be found at https://github.com/FleekHQ/fleek/discussions/20. This wiki is the starting point of capturing any further development in this repo and wiki with the aim to open source it as soon as possible and building this with the community.
