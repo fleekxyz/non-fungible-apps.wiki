@@ -22,7 +22,7 @@ In summary, the POC consisted of the following:
     - Mint
     - List
     - View Details
-    - link to open the site
+    - Link to open the site
 - commands/scripts to deploy, mint, and other operations
 
 Some more notes around these core components ...
