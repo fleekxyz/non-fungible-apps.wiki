@@ -1,6 +1,10 @@
-Mainly the concept approached with this initiative will be proven through:
+Here, you'll find content related to the first proof of concept (POC) that was run.  The objective was to create a basic set of contracts with some form of access control, that can point to a website via metadata and then be linked to ERC721 tokens.  Then display this using our own POC user interface (UI) and via OpenSea.
 
-### **Basic contracts structure:**
+The POC is surfaced in our repo at the point in time we are launching this in Q4 2022.   The repo however will later morph into the MVP for this service.
+
+Breaking it down further, the POC has the following components: 
+
+### **Basic contracts**
 
 The first goal is create a contract extended from [ERC721](https://eips.ethereum.org/EIPS/eip-721) to store metadata about the static sites minted and bind them together with their URI (e.g. IPFS hash) and the application building history. The contract should be able to:
 
@@ -14,13 +18,13 @@ The first goal is create a contract extended from [ERC721](https://eips.ethereum
 
 ### **Minimal UI**
 
-It is going to be provided a minimal user interface for interacting with the created sites contract. The UI should have:
+Also provided in this POC is a minimal UI for interacting with the created contract. The UI should have:
 
 - Site minting
 - Site updating
 - Site preview and link
 
-Also is important that the collection were able to be shown on [OpenSea](https://opensea.io/).
+Also it was important that the collection was able to be shown on [OpenSea](https://opensea.io/).
 
 ## Current Milestones
 
