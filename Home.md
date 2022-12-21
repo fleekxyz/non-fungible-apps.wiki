@@ -23,7 +23,7 @@ With the availability of L2's like Polygon. It made sense for us to develop this
 
 We are here :checkered_flag:
 
-2. Contract improvements and hardening
+2. Contracts and UI Updates
 * Further testing and review
 * Basic structures for community hosting
 * Update UI to support community hosting usecase
@@ -46,7 +46,7 @@ At this point MVP is complete :checkered_flag: MVP! MVP! MVP! durantcrying.gif
 5. Standardization
 
 6. Extensions
-* Verifications (code, phishing, integration verifications)
+* Verification (code, phishing, other integrations)
 * Lens integration
 * Ceramic integration
 * Meta-transactions (requires discussion)
