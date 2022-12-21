@@ -1,13 +1,16 @@
-### Welcome to the Fleek Contracts wiki!
+### Welcome to the NFAs wiki!
 
-This is the landing point for Fleek's initiative to implement infrastructure as Solidity contracts.  The vision is to have this on a suitable L2 or L3 based on EVM so there is flexibility in terms of which chains to work with. And we can create a network of smart contracts that represent the different parts of your stack. The goal is to be a more verifiable and crypto-friendly Serverless.yaml or Cloudformation manifests.
+This is the landing point for Fleek's initiative to implement infrastructure as Solidity contracts.  The vision is to have this on a suitable L2 or L3 based on EVM so there is flexibility in terms of which chains to work with. And we can create a network of smart contracts that represent the different parts of your stack. The goal is to be a more verifiable and crypto-friendly Serverless.yaml or Cloudformation manifests and unlock useful features on top of that framework.
 
 ### Why Contracts
 
-- governance: on-chain management
-- automation: automate control of on-chain infrastructure
-- access: create an unstoppable access point for your apps
-- tokenization: buy, sell, stake, etc
+With the availability of L2's like Polygon. It made sense for us to develop this as Solidity contracts to leverage the crypto benefits that you get by moving some of this stuff on-chain but still not sacrifice on performance or cost. Some of the motiviations for this to unlock the following future benefits:
+
+- governance: on-chain management of your dapp (e.g., build settingss and integrations to DAOs)
+- automation: automate control of on-chain infrastructure (e.g., remove team member address from access control across your infra)
+- access: create an unstoppable access point for your apps (e.g., access your app through decentralized access points like Ethereum and IPFS) and most noteably our community hosting capability that will be our first priority after the baseline contracts are done
+- tokenization: buy, sell, stake, etc (i.e.,  ERC721 support and other forms of tokenization as needed for the baseline contracts and features built on top)
+
 
 ### High Level Roadmap
 
