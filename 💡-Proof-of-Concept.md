@@ -82,4 +82,4 @@ Although we originally thought to use Tailwind for the UI, the team opted for Ch
 
 We also decided that for the POC, only the token controller can mint but in the MVP it might be anyone with a verified status if it's via Fleek confirmation APIs.
 
-Any specific verification were left out for the first POC to allow us to focus on a core and further product develop to get what the next ste of features should be. So things like Fleek builds verification, DNS, ENS were all left out and now it's clearer for the MVP which ones we'll need at first.
+Any specific verification were left out for the first POC to allow us to focus on a core and further product develop to get what the next set of features should be. So things like Fleek builds verification, DNS, ENS were all left out and now it's clearer for the MVP which ones we'll need at first.
