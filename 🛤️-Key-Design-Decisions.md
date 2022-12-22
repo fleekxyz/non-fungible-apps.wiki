@@ -1,6 +1,8 @@
 ### Basic Structure
 
-The contract will contain a mapping that would serve as the main collection of sites.  These sites would be a struct and have its own schema and functionality to represent and in the future automate infrastructure from on-chain contracts. We hope this structure in the future becomes an ERC standard for how to describe infrastructure on chain.  In addition to that, the contract will implement ERC721 where we would have a token for each site that is created in the sites database.
+The contract will contain a mapping that would serve as the main collection of apps.  These apps or sites would be a struct and have its own schema and functionality to represent and in the future, automate infrastructure from on-chain contracts. We hope this structure in the future becomes an ERC standard for how to describe infrastructure on-chain.  In addition to that, the contract will implement ERC721 where we would have a token for each site that is created in the sites database.
+
+Furthermore, we will then add structures and functionality in the contracts that will allow community members to run copied or alternatives for apps minted on NFA.  This will most likely be another struct to describe community hosting instances, and mappings required to store a collection of them and linking them back to the NFT token ID and main app or site. We would also extend the access control to authorize requests related to the community hosted version.
 
 ### Factory and singleton vs Collection
 
@@ -9,11 +11,12 @@ At first, we were discussing whether or not the contracts should be singletons t
 * simpler code
 * close integration with ERC721
 
-TODO: consider security of metatransactions and if that gives more merit to singleton
+Maybe in the future if we need to add meta-transactions we may think about going to a factory and router model where we would create a site contract for each site but that is yet to be needed.
+
 
 ### Access Control
 
-At start the assumption was to use the OpenZeppelin’s AccessControl module. But after some tests we have found that AccessControl would not fit our needs. Changing roles for tokens after a transfer transaction would not  be possible because the contract can’t list the addresses bound to a role, so clear the token role addresses would not be possible. To solve this issue we tried also using the OpenZeppelin’s AccessControlEnumerable module, but to clear up a role would require iterating and removing each of the addresses bound to it, which would be gas intensive and expensive for some cases. Another goal we wanted to accomplish with the roles management was to retrieve all the addresses bound to a role, which we would be unable simply extending EnumerableAccessControl.
+At the start, the assumption was to use the OpenZeppelin’s AccessControl module. But after some tests we have found that AccessControl would not fit our needs. Changing roles for tokens after a transfer transaction would not  be possible because the contract can’t list the addresses bound to a role, so clearing the token role addresses would not be possible. To solve this issue we tried also using the OpenZeppelin’s AccessControlEnumerable module, but to clear up a role would require iterating and removing each of the addresses bound to it, which would be gas intensive and expensive for some cases. Another goal we wanted to accomplish with the roles management was to retrieve all the addresses bound to a role, which we would be unable simply extending EnumerableAccessControl.
 
 We came up with the FleekAccessControl which fills the requirements mentioned above. With it, we are able to have role based control of each token and also for the entire collection individually. Our developed contract uses the combination of mapping and arrays to implement:
 - Address-role binding;
@@ -22,7 +25,7 @@ We came up with the FleekAccessControl which fills the requirements mentioned ab
 
 ### How do we link tokens and Sites objects?
 
-Do we attach the properties of sites to the NFT itself and update the existing mapping or use a new mapping? Do we use structs?
+Both will be in separate mappings and links via the struct. The following was a quick example and differs from what's in our source but was the example used as a starting point:
 
 ```
    mapping(uint256 => uint256) public tokenIdToLevels;
@@ -44,26 +47,24 @@ Do we attach the properties of sites to the NFT itself and update the existing m
    }
 ```
 
-For this, we landed at using a mapping similar to above and using the same ID as the NFT for the sites database. We then use the properties on the struct to dynamically generate the URI based on the ERC721.
+For this, we landed at using a mapping similar to above and using the same ID as the NFT for the sites database. We then use the properties on the struct to dynamically generate the URI based on the ERC721 (more on that in a later section).
 
 ### Library
 
-Should we use library? If so when? https://www.geeksforgeeks.org/solidity-libraries/
+Should we create a library? If so when? https://www.geeksforgeeks.org/solidity-libraries/
 
-This could be a consideration after POC once we have an initial codebase, to see if there are any libraries that we can package stateless, reused code into.
+This could be a consideration after POC once we have an initial codebase, to see if there are any libraries that we can package stateless, reused code into. But for now there was no library created.
 
 ### Proxy 
 
-This can be used update the contracts functionality.  This is something we are postponing for now because we can add a proxy in front of our sites contract at any point. And we can discuss upgradeability closer to deploying to mainnet.
-
-TODO: research Dalton idea: take gnosis approach
+This can be used update the contracts functionality.  This is something we are postponing for now because we can add a proxy in front of our sites contract at any point. And we can discuss upgradeability closer to deploying to mainnet. It is in our plan to make it upgradeable with a proxy, but it's not the current focus.
 
 ### Token
 
 Thanks to input from this Discord conversation: https://discord.com/channels/888907382816636939/888907383496118330/1045816944999276637, some of the tokenomics was discussed. 
 
 * Allowlists - no allow lists for now.  For now the contract owner will mint, but in the future we can see other parties having permission to mint.
-* Distribution - for the POC we are not focusing on the minting cost, transfer fees, or supply.  We would like to establish value for the underlying sites contracts and have further clarity on how this would be rolled out and integrated before we set those.
+* Distribution - for the MVP we are not focusing on the minting cost, transfer fees, or supply.  We would like to establish value for the underlying sites contracts and have further clarity on how this would be rolled out and integrated before we set those.
 * Blacklisting - We may also consider blacklisting in the future.  We don't have any blacklistees ATM but would definitely like to have the mechanism to add any if we need to later for whatever reason.
 
 ### Metadata
