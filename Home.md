@@ -21,7 +21,7 @@ With the availability of L2's like Polygon. It made sense for us to develop this
 * Open source
 * Discuss utility of product and value creation/extraction
 
-We are here :checkered_flag:
+This is complete! :checkered_flag:
 
 2. Contracts and UI Updates
 * Further testing and review
