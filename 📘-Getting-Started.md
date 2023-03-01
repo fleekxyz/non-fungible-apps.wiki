@@ -8,14 +8,17 @@ There are a lot of different crypto wallet applications in the market, but we re
 
 # Polygon Network
 
+TODO: replace with ethereum mainnet
 In the web3 world there are a bunch of different networks that you can interact with. Each network has its own particularities and features. This project takes [Polygon Network](https://polygon.technology/) as it start main network and we will be approaching it in the following content. You will need to setup the network in your wallet to make it possible to communicate with it. Follow [this instruction on Polygon wiki](https://wiki.polygon.technology/docs/develop/metamask/config-polygon-on-metamask/) to setup the network in your Metamask wallet. It is important to setup both `Polygon-Mainnet` and `Mumbai-Testnet`.
 
 ## Mumbai testnet
 
+TODO: replace with ethereum mainnet
 Almost every network has mocked version for development purposes, that's what we call `testnet`. Polygon is not different and its testnet is called Mumbai. If you have followed the [the previous section](#polygon-network), you should already have the `Mumbai-Testnet` setup on your Metamask wallet and you are able to select it in the top right corner of your browser extension. Working with the testnet we can get free amounts of `MATIC`, so we are able to pay for Ethereum gas and test out our contracts.
 
 ## Faucet
 
+TODO: replace with ethereum mainnet
 The Faucet application is where you can retrieve your free `MATIC` for testing on `Mumbai-Testnet`. First of all access the [Polygon Faucet app](https://faucet.polygon.technology/), and select `Mumbai` in the network selection field. The token selection field should be set to `MATIC Token`. Now grab your wallet address on your Metamask extension and paste it in the wallet address field. Submit the form and wait for few seconds and the you will be able to see a few `MATIC` on your wallet.
 
 # Testing
@@ -24,7 +27,7 @@ We use Hardat and Foundry for test. To get instructions about it, please refer t
 
 # Deploying
 
-After developing your changes you are up to deploy the contracts through testnets and test it. We recommend using `Mumbai-Testnet` but you may choose any network you want.
+After developing your changes you are up to deploy the contracts through testnets and test it. We recommend using `Sepholia` but you may choose any network you want.
 
 For deployment instructions, please refer to the deployments section of our [readme](https://github.com/fleekxyz/non-fungible-apps/#-deployment).
 
