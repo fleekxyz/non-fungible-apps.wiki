@@ -4,7 +4,7 @@ This is the landing point for Fleek's initiative to implement infrastructure as 
 
 ### ❓Why Contracts
 
-With the availability of L2's like Polygon. It made sense for us to develop this as Solidity contracts to leverage the crypto benefits that you get by moving some of this stuff on-chain but still not sacrifice on performance or cost. Some of the motiviations for this to unlock the following future benefits:
+Some of the motiviations for this to unlock the following future benefits:
 
 - governance: on-chain management of your dapp (e.g., build settingss and integrations to DAOs)
 - automation: automate control of on-chain infrastructure (e.g., remove team member address from access control across your infra)
