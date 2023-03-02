@@ -1,3 +1,7 @@
+### Network
+
+We had original started with Polygon but during the MVP build we decided to move to Ethereum Mainnet.  This was done for better security that mainnet provides as well as direct integrations with other on-chain systems like ENS.
+
 ### Basic Structure
 
 The contract will contain a mapping that would serve as the main collection of apps.  These apps or sites would be a struct and have its own schema and functionality to represent and in the future, automate infrastructure from on-chain contracts. We hope this structure in the future becomes an ERC standard for how to describe infrastructure on-chain.  In addition to that, the contract will implement ERC721 where we would have a token for each site that is created in the sites database.
