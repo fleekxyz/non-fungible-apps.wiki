@@ -6,29 +6,29 @@ This is the landing point for Fleek's initiative to implement infrastructure as 
 
 ### ❓Why Contracts
 
-Some of the motiviations for this to unlock the following future benefits:
+Some of the motivations for this to unlock the following future benefits:
 
-- governance: on-chain management of your dapp (e.g., build settingss and integrations to DAOs)
+- governance: on-chain management of your dapp (e.g., build settings and integrations to DAOs)
 - automation: automate control of on-chain infrastructure (e.g., remove team member address from access control across your infra)
-- access: create an unstoppable access point for your apps (e.g., access your app through decentralized access points like Ethereum and IPFS) and most noteably our community hosting capability that will be our first priority after the baseline contracts are done
+- access: create an unstoppable access point for your apps (e.g., access your app through decentralized access points like Ethereum and IPFS) and most notably our community hosting capability that will be our first priority after the baseline contracts are done
 - tokenization: buy, sell, stake, etc (i.e.,  ERC721 support and other forms of tokenization as needed for the baseline contracts and features built on top)
 
 
-###  🛣️ High Level Roadmap
+###  🛣️ High-Level Roadmap
 
 1. Standalone Proof-of-concept (POC)
 * Basic structure of contracts, static sites use case, minimal metadata, ERC721 integration, access control
 * Minimal UI (minting, listing, viewing, visiting)
 * Documentation (installing, running, testing, contributing) and Wiki (project structure, engineering topics)
 * Open source
-* Discuss utility of product and value creation/extraction
+* Discuss the utility of product and value creation/extraction
 
 This is complete! :checkered_flag:
 
 2. Contracts and UI Updates
 * Further testing and review
 * Basic structures for community hosting
-* Update UI to support community hosting usecase
+* Update UI to support community hosting use case
 * Add more metadata/functionality
 * Proxy
 * Gas optimizations, security review, fuzz testing
@@ -56,7 +56,7 @@ At this point MVP is complete :checkered_flag: MVP! MVP! MVP! durantcrying.gif
 
 ### 💡Background
 
-Fleek presented "sites as nfts" originally and the idea was take make web applications deployed on Fleek NFTs and mint them on chain and find useful applications for the community. Since then we have been discussing the concept and what the next steps should be including ramping up on the POC work for it. This wiki is the starting point of capturing any further development in this repo and wiki with the aim to open source it as soon as possible and building this with the community.
+Fleek presented "sites as nfts" originally and the idea was to make web applications deployed on Fleek NFTs and mint them on-chain and find useful applications for the community. Since then we have been discussing the concept and what the next steps should be including ramping up the POC work for it. This wiki is the starting point of capturing any further development in this repo and wiki with the aim to open source it as soon as possible and build this with the community.
 
 ### 🐛 Bug reporting
 
