@@ -1,7 +1,5 @@
 ### 👋🏼 Welcome to the NFAs wiki!
 
-NOTE: we changed from Polygon to Ethereum mainnet, so some areas of this wiki might be outdated and the will update soon.
-
 This is the landing point for Fleek's initiative to implement infrastructure as Solidity contracts.  The vision is to have this on Ethereum Mainnet. And we can create a network of smart contracts that represent the different parts of your stack. The goal is to be a more verifiable and crypto-friendly Serverless.yaml or Cloudformation manifests and unlock useful features on top of that framework.
 
 ### ❓Why Contracts
